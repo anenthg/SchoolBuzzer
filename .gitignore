@@ -1,0 +1,7 @@
+# Real credentials, child/bus IDs, home coordinates - never commit
+secrets.h
+*.private.md
+
+build/
+.DS_Store
+.vscode/
